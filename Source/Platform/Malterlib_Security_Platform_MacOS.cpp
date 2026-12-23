@@ -450,7 +450,7 @@ void NMib::NSys::fg_UserManagement_CreateGroup(NMib::NStr::CStr const &_GroupNam
 	{
 		NMib::NStr::CStr FileLockName = NMib::NFile::CFile::fs_GetRawTemporaryDirectory() / "dscl-gid.lock"; // Prevent race conditions
 		NMib::NFile::CLockFile LockFile(FileLockName);
-		LockFile.f_Lock();
+		LockFile.f_LockWithException();
 
 		{
 			NMib::NStr::CStr StdOut;
