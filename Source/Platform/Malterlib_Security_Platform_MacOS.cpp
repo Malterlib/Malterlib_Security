@@ -43,7 +43,7 @@ namespace
 	}
 
 	template <typename tf_FCheck>
-	void fg_WaitForUpdate(tf_FCheck &&_fCheck)
+	void fg_WaitForUpdate(DMibRunsGivenFunctionInPlace tf_FCheck &&_fCheck)
 	{
 		NMib::NTime::CStopwatch Stopwatch{true};
 
